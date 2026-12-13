@@ -1,5 +1,7 @@
 # Multi-Site Network Design and Validation
 
+**Tools and notation:** `Cisco Packet Tracer` · `Cisco IOS CLI` · `Mermaid`
+
 A Cisco Packet Tracer simulation I built for Networking and Cloud Computing (COMP2270) at Macquarie University. I configured IP addressing, routing and VLAN segmentation, then checked that traffic reached the intended destinations and stayed isolated where expected.
 
 ## Network design
